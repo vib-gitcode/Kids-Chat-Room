@@ -1,0 +1,48 @@
+p
+{
+    padding: 1cm;
+    outline: solid rgb(0, 66, 128) 4px;
+    border-radius: 100px;
+}
+.navbar
+{
+    padding: 1cm;
+    outline: solid rgb(0, 66, 128) 1cm;
+    border-radius: 100px;
+    display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: bottom;     /* vertical center */
+    
+}
+#navbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+}
+
+#msgbox {
+  flex: 1;
+  padding: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+input[type="submit"] {
+  padding: 12px 20px;
+  background: #459fff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
